@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "ddddocr-node": "2.3.0",
-    "iconv-lite": "0.7.3",
+    "iconv-lite": "1.1.0",
     "playwright-core": "1.64.0"
   }
 }
